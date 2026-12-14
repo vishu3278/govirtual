@@ -10,7 +10,7 @@
     "build": "cross-env NODE_ENV=production webpack --progress --hide-modules"
   },
   "dependencies": {
-    "axios": "^0.30.2",
+    "axios": "^0.34.0",
     "mobile-device-detect": "^0.4.3",
     "vue": "^3.0.0",
     "vue-carousel": "^0.18.0",
